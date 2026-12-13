@@ -1,0 +1,26 @@
+name: Publish verified Mea Companion downloads
+on:
+  push:
+    branches: [main]
+    paths: [release-request.json]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: mea-public-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'Aleksei-Melnik/MeaCompanion-Releases' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Download, verify and publish signed binaries
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: ./Publish-VerifiedRelease.ps1 -RequestPath release-request.json -PublicKeyPath MeaUpdatePublicKey.pem -Destination '${{ runner.temp }}/mea-verified-release'
