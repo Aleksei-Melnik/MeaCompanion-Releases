@@ -1,0 +1,39 @@
+{
+  "notes": "# Mea Companion0.2.1\n\nMea Companion now downloads signed updates from this public channel without a GitHub account. Application development remains private.\n\n**Download and run MeaCompanion.exe.** It includes .NET and the signed application package; no ZIP extraction is needed.\n\n**Upgrading from0.2.0 or earlier:** quit Mea Companion through its tray menu before starting this EXE. This one-time step switches to the public update channel. Existing chats, settings and encrypted API keys are preserved.\n\nFor future updates use **Settings → General → Updates**. Automatic download is optional; installation waits until voice conversations and tasks are idle. The existing update signing key is unchanged.\n\nWindows10 2004 or newer, x64, and Microsoft Edge WebView2 Runtime are required.\n",
+  "schema": 1,
+  "version": "0.2.1",
+  "assets": [
+    {
+      "name": "MeaCompanion.exe",
+      "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1476690770/b8c99719-61d2-4edc-ae93-833f43493ea9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-13T01%3A31%3A13Z&rscd=attachment%3B+filename%3DMeaCompanion.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-13T00%3A30%3A18Z&ske=2026-12-13T01%3A31%3A13Z&sks=b&skv=2018-11-09&sig=rM0jjegfeZ0tR4j8bA2nxJ4qMywOEHBrR2cfRZDnhQQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzEyNjIyMywibmJmIjoxNzk3MTIyNjIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.yQ2NeLioxhrr2w_qcUlhsH0S7pyd6TDwCDPwHtlMIGQ&response-content-disposition=attachment%3B%20filename%3DMeaCompanion.exe&response-content-type=application%2Foctet-stream",
+      "sha256": "728c1a448a83dadacb8febbf308f7c373c26c0ed98ea136eb272f9391019b4af",
+      "size": 226763782
+    },
+    {
+      "name": "MeaCompanion-win-x64.zip",
+      "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1476690770/dae2b019-74b5-468d-bb5a-91d4d41ecffb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-13T01%3A33%3A02Z&rscd=attachment%3B+filename%3DMeaCompanion-win-x64.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-13T00%3A32%3A52Z&ske=2026-12-13T01%3A33%3A02Z&sks=b&skv=2018-11-09&sig=qZuGbza7whnEzXG0jn80ZOv9mZANi26gwD3Uc9805Fg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzEyNjIyMywibmJmIjoxNzk3MTIyNjIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.yQ2NeLioxhrr2w_qcUlhsH0S7pyd6TDwCDPwHtlMIGQ&response-content-disposition=attachment%3B%20filename%3DMeaCompanion-win-x64.zip&response-content-type=application%2Foctet-stream",
+      "sha256": "4db70fe1e5e9a3a9ec616320f8b949267781db74ab1a6522e3ef5cab873551b1",
+      "size": 182600077
+    },
+    {
+      "name": "MeaCompanion-win-x64-update.zip",
+      "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1476690770/84e24252-c5ff-48a0-8bb8-728ea0c55a55?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-13T01%3A40%3A02Z&rscd=attachment%3B+filename%3DMeaCompanion-win-x64-update.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-13T00%3A39%3A29Z&ske=2026-12-13T01%3A40%3A02Z&sks=b&skv=2018-11-09&sig=JMRxJRgOSi2C%2FF4QQoEBSsq3SLMlim3Wm1m4aUN4wvw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzEyNjIyMywibmJmIjoxNzk3MTIyNjIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.yQ2NeLioxhrr2w_qcUlhsH0S7pyd6TDwCDPwHtlMIGQ&response-content-disposition=attachment%3B%20filename%3DMeaCompanion-win-x64-update.zip&response-content-type=application%2Foctet-stream",
+      "sha256": "b6f7cf2aa398caefd06e8de339d4238d5be65c9d1eb01618bf9e85f36d9466f0",
+      "size": 182573912
+    },
+    {
+      "name": "MeaCompanion-update.json",
+      "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1476690770/16f5c7cf-4152-4d4b-83c6-5c32d9517e75?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-13T01%3A25%3A11Z&rscd=attachment%3B+filename%3DMeaCompanion-update.json&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-13T00%3A24%3A40Z&ske=2026-12-13T01%3A25%3A11Z&sks=b&skv=2018-11-09&sig=Um%2B4gAaXGx1w4u7HhJThXWalDr87GU7aOHlxsEt%2FMEw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzEyMjkyMywibmJmIjoxNzk3MTIyNjIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ubALk9MHbRDzYDuLIGCGJUSio2yvTLimbSaAlSnRA5Q&response-content-disposition=attachment%3B%20filename%3DMeaCompanion-update.json&response-content-type=application%2Foctet-stream",
+      "sha256": "3d06cc55e358572f19422f885230c8a528d831dc099458cd2d470dc16f8dd894",
+      "size": 67025
+    },
+    {
+      "name": "MeaCompanion-update.sig",
+      "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1476690770/04719b7a-36a5-4acd-9b81-25f480b017b8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-13T01%3A31%3A38Z&rscd=attachment%3B+filename%3DMeaCompanion-update.sig&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-13T00%3A31%3A08Z&ske=2026-12-13T01%3A31%3A38Z&sks=b&skv=2018-11-09&sig=4O%2Bks2bZre6QBVpbZdtdxM%2BGqb1UxI7laEd2V5T78g4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzEyMjkyNCwibmJmIjoxNzk3MTIyNjI0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0L6MG6W7ZH49DadXKoIVZ2qgW9C2wqXMxILeaY837hY&response-content-disposition=attachment%3B%20filename%3DMeaCompanion-update.sig&response-content-type=application%2Foctet-stream",
+      "sha256": "1a82339771a05a6c5217bcad5b972deed3653b0458c53de88facb0d3efa81b37",
+      "size": 384
+    }
+  ],
+  "createdAt": "2026-12-13T00:43:44.1801018+00:00",
+  "expiresAt": "2026-12-13T01:33:44.1801018+00:00"
+}
